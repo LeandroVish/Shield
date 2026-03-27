@@ -1,0 +1,176 @@
+html{
+    font-size: clamp(1rem, calc(0.5rem  + 2vw), 1.625rem);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header{
+    padding: 3vh;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+header nav ul{
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+header nav ul li a {
+    color: #03045E;
+    font-size: large;
+}
+header nav ul li button{
+    width: 4vw;
+    font-size: large;
+    height: 1.5rem;
+    border-radius: 7px;
+    background-color: #03045E;
+    color: aliceblue;
+}
+header nav ul li button:hover{
+    cursor: pointer;
+    background-color: #8400ff;
+        transition: 0.5s;
+
+}
+
+
+header img{
+    max-width: 6rem;
+}
+
+section.banner{
+    display: flex;
+    justify-content: space-around;
+    margin: 2.5rem 7rem 0 7rem;
+}
+
+section.banner h2{
+    color: #03045E;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+section.banner p{
+    font-size: large;
+}
+
+section.banner p button{
+    background-color: #0098FF;
+    color: aliceblue;
+    padding: 2vh;
+    font-size: large;
+    border-radius: 0.2rem;
+    
+}
+
+section.banner p button:hover{
+    cursor: pointer;
+    background-color: #8400ff;
+    transition: 0.5s;
+}
+section.banner div{
+    width: 30vw;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
+section.service {
+    text-align: center;
+    padding: 1vw 10vw 5vw 10vw;
+    background-color: #F6F6F6;
+}
+
+section.service h2{
+    color: #03045E;
+    font-weight: 1000;
+    font-size: larger;
+    margin: 10vw 0vw 5vw 0vw;
+}
+
+section.service h3{
+    margin: 2vh 0vh 3vh 0vh;
+    color: #03045E;
+    font-size: x-large;
+    font-weight: 600;
+
+}
+
+
+section.service ul{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+section.service ul li p{
+    font-size: medium;
+    color: rgb(100, 100, 100);
+    width: 20vw;
+}
+section.service ul li img{
+    max-width: 8vh;
+}
+
+section.folowers {
+    background-color: #0098FF;
+    padding: 11vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+section.folowers h1{
+    color: #FFFF;
+    font-weight: bolder;
+    font-size: 2.6vw;
+}
+section.folowers p{
+    font-size: x-large;
+    color:#FFFF ;
+}
+section.folowers div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer{
+    padding: 10vh;
+    background-color: #ffffff;
+    display: flex;  
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer div.logo img{
+    max-width: 9rem;
+}
+footer div.logo p {
+    font-size: large;
+    width: 15vw;
+    color:rgb(136, 136, 136) ;
+
+}
+footer ul{
+    display: flex;
+    flex-direction: column;
+    align-items: start;     
+}
+
+footer ul li h3{
+    font-weight: 800;
+    color: #03045E;
+
+}
+footer ul li p{
+    margin: 1.7vh 0vh 1.7vh 0vh;
+    font-size: x-large;
+        color:rgb(136, 136, 136) ;
+
+}
+footer ul li{
+    margin: 2vh 0vh 2vh 0vh;
+}
+footer ul li img{
+    margin: 2vh;
+}
